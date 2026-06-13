@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capabilities Gallery | Streamline Industrial Services N.V.</title>
+    <meta name="description" content="Explore our industrial capabilities including scaffolding, fabrication, surface preparation, and mechanical services.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Capabilities Gallery | Streamline">
+    <meta property="og:description" content="Our industrial capabilities.">
+    <meta property="og:image" content="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png" type="image/png">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <style>
+        .project-card {
+            background: var(--color-white);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: var(--transition-normal);
+            border: 1px solid #E2E8F0;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: var(--color-orange);
+        }
+        .project-img {
+            height: 250px;
+            position: relative;
+            overflow: hidden;
+            background-color: var(--color-navy);
+        }
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .project-card:hover .project-img img {
+            transform: scale(1.1);
+        }
+        .project-category {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background-color: var(--color-orange);
+            color: var(--color-white);
+            padding: 0.3rem 0.8rem;
+            font-size: 0.8rem;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            border-radius: 2px;
+            z-index: 2;
+        }
+        .project-content {
+            padding: 1.5rem;
+        }
+        .project-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .project-content p {
+            color: var(--color-grey);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+        .project-link {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--color-navy);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .project-link i {
+            font-size: 0.8rem;
+            transition: transform 0.2s;
+        }
+        .project-card:hover .project-link {
+            color: var(--color-orange);
+        }
+        .project-card:hover .project-link i {
+            transform: translateX(5px);
+        }
+        .gallery-note {
+            background-color: #FFFBEA;
+            border-left: 4px solid #F59E0B;
+            padding: 1rem 1.5rem;
+            margin-bottom: 3rem;
+            border-radius: 0 4px 4px 0;
+            color: #92400E;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png" alt="Streamline Industrial Services N.V. Logo">
+            </a>
+            
+            <button class="hamburger" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="epc.html" class="nav-link">EPC</a>
+                <a href="hsse.html" class="nav-link">HSSE</a>
+                <a href="industries.html" class="nav-link">Industries</a>
+                <a href="trinidad.html" class="nav-link">Trinidad</a>
+                <a href="capabilities.html" class="nav-link active">Capabilities</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1508873699372-7aeab60b44ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container page-header-content">
+            <h1>Capabilities Gallery</h1>
+            <p>Showcasing Our Industrial Execution Capabilities</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            
+            <!-- Note to user/client -->
+            <div class="gallery-note">
+                <i class="fas fa-info-circle" style="margin-right: 10px;"></i> 
+                <strong>Note:</strong> This section showcases our service capabilities. Project references, photos, and case studies will be added as approved by clients.
+            </div>
+
+            <div class="grid-3">
+                
+                <!-- Capability 1 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <span class="project-category">Scaffolding Works</span>
+                        <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Refinery Scaffolding Access">
+                    </div>
+                    <div class="project-content">
+                        <h3>Suspended Access Systems</h3>
+                        <p>Design, erection, inspection, and dismantling of scaffolding and access solutions for industrial facilities.</p>
+                        <a href="contact.html?service=Scaffolding" class="project-link">Request This Service <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Capability 2 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <span class="project-category">Fabrication & Welding</span>
+                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Process Piping Fabrication">
+                    </div>
+                    <div class="project-content">
+                        <h3>Structural & Piping Fabrication</h3>
+                        <p>Off-site fabrication and on-site installation of structural steel and process piping systems.</p>
+                        <a href="contact.html?service=Fabrication and Welding" class="project-link">Request This Service <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Capability 3 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <span class="project-category">Surface Preparation</span>
+                        <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Storage Tank Sandblasting">
+                    </div>
+                    <div class="project-content">
+                        <h3>Abrasive Blasting & Cleaning</h3>
+                        <p>Surface preparation for coating applications, including abrasive blasting and quality control.</p>
+                        <a href="contact.html?service=Sandblasting" class="project-link">Request This Service <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Capability 4 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <span class="project-category">Coating & Painting</span>
+                        <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Marine Grade Coating">
+                    </div>
+                    <div class="project-content">
+                        <h3>Protective Coating Systems</h3>
+                        <p>Application of industrial protective coatings for corrosion control and asset preservation.</p>
+                        <a href="contact.html?service=Coating and Painting" class="project-link">Request This Service <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Capability 5 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <span class="project-category">Mechanical Services</span>
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Valve Replacement">
+                    </div>
+                    <div class="project-content">
+                        <h3>Tank & Mechanical Maintenance</h3>
+                        <p>Installation, maintenance, and repair of tanks, vessels, valves, and piping systems.</p>
+                        <a href="contact.html?service=Mechanical Services" class="project-link">Request This Service <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Capability 6 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <span class="project-category">Insulation & Fireproofing</span>
+                        <img src="https://images.unsplash.com/photo-1565516772186-25867332b719?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pipeline Insulation">
+                    </div>
+                    <div class="project-content">
+                        <h3>Insulation & Fire Protection</h3>
+                        <p>Thermal insulation, acoustic insulation, and passive fireproofing solutions.</p>
+                        <a href="contact.html?service=Fireproofing and Insulation" class="project-link">Request This Service <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png" alt="Streamline Logo">
+                    </a>
+                    <p style="margin-bottom: 1.5rem; max-width: 300px;">Industrial EPC, Maintenance & Access Solutions for Suriname and Trinidad.</p>
+                    <a href="capability.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Download Capability Statement</a>
+                </div>
+                
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="epc.html">EPC Project Delivery</a></li>
+                        <li><a href="hsse.html">HSSE & Quality</a></li>
+                        <li><a href="industries.html">Industries Served</a></li>
+                        <li><a href="trinidad.html">Trinidad Expansion</a></li>
+                        <li><a href="capabilities.html">Capabilities</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#scaffolding">Scaffolding</a></li>
+                        <li><a href="services.html#fabrication">Fabrication & Welding</a></li>
+                        <li><a href="services.html#sandblasting">Sandblasting</a></li>
+                        <li><a href="services.html#coating">Coating & Painting</a></li>
+                        <li><a href="services.html#mechanical">Mechanical Services</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Milostraat #28<br>Suriname</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+597-8683091<br>+597-8797660</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>
+                                <a href="mailto:finance@streamsol.co" style="color: #A0AEC0;">finance@streamsol.co</a><br>
+                                <a href="mailto:timothybattoo@streamsol.co" style="color: #A0AEC0;">timothybattoo@streamsol.co</a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Streamline Industrial Services N.V. All Rights Reserved.</p>
+                <p style="font-size: 0.85rem;">FIN#: 2000060765</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

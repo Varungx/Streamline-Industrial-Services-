@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us & Request a Quote | Streamline Industrial Services N.V.</title>
+    <meta name="description" content="Contact Streamline Industrial Services N.V. for EPC, industrial maintenance, and service quotes in Suriname and Trinidad.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Contact Streamline Industrial Services">
+    <meta property="og:description" content="Request a quote for industrial services.">
+    <meta property="og:image" content="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png" type="image/png">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png" alt="Streamline Industrial Services N.V. Logo">
+            </a>
+            
+            <button class="hamburger" aria-label="Toggle Navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="epc.html" class="nav-link">EPC</a>
+                <a href="hsse.html" class="nav-link">HSSE</a>
+                <a href="industries.html" class="nav-link">Industries</a>
+                <a href="trinidad.html" class="nav-link">Trinidad</a>
+                <a href="capabilities.html" class="nav-link">Capabilities</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" style="background-image: url('https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container page-header-content">
+            <h1>Contact & Request a Quote</h1>
+            <p>Connect with Our Commercial and Technical Teams</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="grid-2">
+                
+                <!-- Contact Information -->
+                <div>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p style="margin-bottom: 2rem;">We are ready to support your next industrial project in Suriname or Trinidad. Reach out to discuss EPC delivery, scaffolding, mechanical services, or to request a detailed quote.</p>
+                    
+                    <div style="margin-bottom: 1.5rem; display: flex; gap: 1rem;">
+                        <div style="color: var(--color-orange); font-size: 1.5rem;"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem;">Head Office</h4>
+                            <p style="margin-bottom: 0;">Milostraat #28<br>Suriname</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; gap: 1rem;">
+                        <div style="color: var(--color-orange); font-size: 1.5rem;"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem;">Phone</h4>
+                            <p style="margin-bottom: 0;">+597-8683091<br>+597-8797660</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; gap: 1rem;">
+                        <div style="color: var(--color-orange); font-size: 1.5rem;"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem;">Email</h4>
+                            <p style="margin-bottom: 0;">
+                                <a href="mailto:finance@streamsol.co" style="color: var(--color-navy);">finance@streamsol.co</a><br>
+                                <a href="mailto:timothybattoo@streamsol.co" style="color: var(--color-navy);">timothybattoo@streamsol.co</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 2rem; display: flex; gap: 1rem;">
+                        <div style="color: var(--color-orange); font-size: 1.5rem;"><i class="fas fa-file-invoice"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 0.2rem;">Company Details</h4>
+                            <p style="margin-bottom: 0;">FIN#: 2000060765</p>
+                        </div>
+                    </div>
+
+                    <!-- WhatsApp CTA -->
+                    <a href="https://wa.me/5978683091" target="_blank" class="btn btn-outline" style="background-color: #25D366; border-color: #25D366; color: white; display: inline-flex; align-items: center; gap: 0.5rem;">
+                        <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i> Chat on WhatsApp
+                    </a>
+                </div>
+
+                <!-- Quote Form -->
+                <div>
+                    <!-- Success Message -->
+                    <div id="successMessage" style="display: none; background-color: #10B981; color: white; padding: 1.5rem; border-radius: 4px; margin-bottom: 1.5rem;">
+                        <i class="fas fa-check-circle" style="margin-right: 0.5rem;"></i> Thank you for your inquiry! We will get back to you shortly.
+                    </div>
+
+                    <!-- Error Message -->
+                    <div id="errorMessage" style="display: none; background-color: #EF4444; color: white; padding: 1.5rem; border-radius: 4px; margin-bottom: 1.5rem;">
+                        <i class="fas fa-exclamation-circle" style="margin-right: 0.5rem;"></i> There was an error sending your message. Please try again or email us directly.
+                    </div>
+
+                    <form id="quoteForm" class="contact-form">
+                        <!-- Honeypot Field -->
+                        <div style="display: none;">
+                            <label for="honeypot">Leave this field blank</label>
+                            <input type="text" id="honeypot" name="honeypot">
+                        </div>
+
+                        <h3 style="margin-bottom: 1.5rem; border-bottom: 2px solid var(--color-orange); padding-bottom: 0.5rem; display: inline-block;">Request a Quote</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="companyName">Company Name *</label>
+                                <input type="text" id="companyName" name="companyName" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="country">Country</label>
+                                <select id="country" name="country" class="form-control">
+                                    <option value="Suriname">Suriname</option>
+                                    <option value="Trinidad">Trinidad and Tobago</option>
+                                    <option value="Other">Other Caribbean / International</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="projectLocation">Project Location / Site</label>
+                                <input type="text" id="projectLocation" name="projectLocation" class="form-control">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="serviceRequired">Service Required *</label>
+                                <select id="serviceRequired" name="serviceRequired" class="form-control" required>
+                                    <option value="" disabled selected>Select a primary service...</option>
+                                    <option value="EPC Project Delivery">EPC Project Delivery</option>
+                                    <option value="Scaffolding">Scaffolding & Access</option>
+                                    <option value="Fabrication and Welding">Fabrication & Welding</option>
+                                    <option value="Sandblasting">Sandblasting & Surface Prep</option>
+                                    <option value="Coating and Painting">Coating & Painting</option>
+                                    <option value="Fireproofing and Insulation">Fireproofing & Insulation</option>
+                                    <option value="Mechanical Services">Mechanical Services</option>
+                                    <option value="HSSE Training">HSSE Training</option>
+                                    <option value="Multiple/Other">Multiple Services / Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="timeline">Project Timeline</label>
+                                <select id="timeline" name="timeline" class="form-control">
+                                    <option value="Immediate">Immediate / Emergency</option>
+                                    <option value="1-3 Months">1 - 3 Months</option>
+                                    <option value="3-6 Months">3 - 6 Months</option>
+                                    <option value="6+ Months">6+ Months / Planning Stage</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="message">Project Details / Message *</label>
+                            <textarea id="message" name="message" class="form-control" required placeholder="Please provide details about scope of work, technical requirements, or specific challenges..."></textarea>
+                        </div>
+
+                        <div class="form-group" style="background-color: #F8FAFC; padding: 1rem; border: 1px dashed #CBD5E0; border-radius: 4px;">
+                            <label class="form-label" style="margin-bottom: 0.2rem;"><i class="fas fa-paperclip"></i> Attach Document (Optional)</label>
+                            <p class="form-text" style="margin-top: 0; margin-bottom: 0.5rem;">Please email attachments directly to finance@streamsol.co or timothybattoo@streamsol.co.</p>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Preferred Contact Method</label>
+                            <div style="display: flex; gap: 1rem; margin-top: 0.5rem;">
+                                <label style="display: flex; align-items: center; gap: 0.3rem; font-size: 0.9rem; color: var(--color-charcoal);"><input type="radio" name="contactMethod" value="Email" checked> Email</label>
+                                <label style="display: flex; align-items: center; gap: 0.3rem; font-size: 0.9rem; color: var(--color-charcoal);"><input type="radio" name="contactMethod" value="Phone"> Phone</label>
+                                <label style="display: flex; align-items: center; gap: 0.3rem; font-size: 0.9rem; color: var(--color-charcoal);"><input type="radio" name="contactMethod" value="WhatsApp"> WhatsApp</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label style="display: flex; align-items: flex-start; gap: 0.5rem; font-size: 0.9rem; color: var(--color-charcoal); cursor: pointer;">
+                                <input type="checkbox" id="privacyConsent" name="privacyConsent" required style="margin-top: 0.25rem;">
+                                <span>I agree to the <a href="privacy.html" style="color: var(--color-orange); text-decoration: underline;">Privacy Policy</a> and consent to having my information used to contact me about my request.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Submit Quote Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Placeholder Section -->
+    <section>
+        <!-- Placeholder for a Google Map Embed -->
+        <div style="width: 100%; height: 400px; background-color: #E2E8F0; display: flex; align-items: center; justify-content: center; position: relative;">
+            <div style="text-align: center; color: var(--color-navy);">
+                <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: 1rem; color: var(--color-orange);"></i>
+                <h3 style="font-family: var(--font-heading);">Map Placeholder</h3>
+                <p>Embed Google Maps iframe here for Milostraat #28, Suriname.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <a href="index.html" class="footer-logo">
+                        <img src="assets/images/STREAMLINE INDUSTRIAL SERVICES  Background removed.png" alt="Streamline Logo">
+                    </a>
+                    <p style="margin-bottom: 1.5rem; max-width: 300px;">Industrial EPC, Maintenance & Access Solutions for Suriname and Trinidad.</p>
+                    <a href="capability.html" class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Download Capability Statement</a>
+                </div>
+                
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="epc.html">EPC Project Delivery</a></li>
+                        <li><a href="hsse.html">HSSE & Quality</a></li>
+                        <li><a href="industries.html">Industries Served</a></li>
+                        <li><a href="trinidad.html">Trinidad Expansion</a></li>
+                        <li><a href="capabilities.html">Capabilities</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#scaffolding">Scaffolding</a></li>
+                        <li><a href="services.html#fabrication">Fabrication & Welding</a></li>
+                        <li><a href="services.html#sandblasting">Sandblasting</a></li>
+                        <li><a href="services.html#coating">Coating & Painting</a></li>
+                        <li><a href="services.html#mechanical">Mechanical Services</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4>Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Milostraat #28<br>Suriname</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+597-8683091<br>+597-8797660</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>
+                                <a href="mailto:finance@streamsol.co" style="color: #A0AEC0;">finance@streamsol.co</a><br>
+                                <a href="mailto:timothybattoo@streamsol.co" style="color: #A0AEC0;">timothybattoo@streamsol.co</a>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Streamline Industrial Services N.V. All Rights Reserved.</p>
+                <p style="font-size: 0.85rem;">FIN#: 2000060765</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Simple script to pre-select service based on URL parameter (e.g. ?service=Scaffolding)
+        document.addEventListener('DOMContentLoaded', () => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const service = urlParams.get('service');
+            const subject = urlParams.get('subject');
+            
+            if (service) {
+                const select = document.getElementById('serviceRequired');
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value === service) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+
+            if (subject) {
+                const messageBox = document.getElementById('message');
+                messageBox.value = "Inquiry regarding: " + subject + "\n\n";
+            }
+
+            // Form submission handler
+            const quoteForm = document.getElementById('quoteForm');
+            const successMessage = document.getElementById('successMessage');
+            const errorMessage = document.getElementById('errorMessage');
+
+            quoteForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                // Check honeypot
+                const honeypot = document.getElementById('honeypot');
+                if (honeypot.value) {
+                    // Bot detected, silently ignore
+                    return;
+                }
+
+                // Get form data
+                const formData = new FormData(quoteForm);
+                
+                // Build mailto link
+                let body = "Full Name: " + formData.get('fullName') + "\n";
+                body += "Company Name: " + formData.get('companyName') + "\n";
+                body += "Email: " + formData.get('email') + "\n";
+                body += "Phone: " + formData.get('phone') + "\n";
+                body += "Country: " + formData.get('country') + "\n";
+                body += "Project Location: " + formData.get('projectLocation') + "\n";
+                body += "Service Required: " + formData.get('serviceRequired') + "\n";
+                body += "Project Timeline: " + formData.get('timeline') + "\n";
+                body += "Preferred Contact Method: " + formData.get('contactMethod') + "\n\n";
+                body += "Project Details:\n" + formData.get('message');
+
+                const subject = "Quote Request from " + formData.get('companyName');
+                const mailtoLink = "mailto:finance@streamsol.co,timothybattoo@streamsol.co?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+
+                // Open mailto link
+                window.location.href = mailtoLink;
+
+                // Show success message
+                successMessage.style.display = 'block';
+                errorMessage.style.display = 'none';
+                quoteForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>
